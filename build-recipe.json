@@ -1,0 +1,21 @@
+{
+  "title": "Capcom vs. SNK 2",
+  "product": "T1249M",
+  "binary_sha256": "88dc632f91b27becdb62a14c93abba57c3849fa134c87226a3f2e1b94b6aea09",
+  "cmake_flags": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_OSX_ARCHITECTURES": "arm64",
+    "CMAKE_OSX_DEPLOYMENT_TARGET": "",
+    "DREAM_BUILD_TESTS": "ON",
+    "DREAM_DEV_INTERPRETER": "ON",
+    "DREAM_RENDERER": "ON",
+    "DREAM_TRANSLATE_EXTRA_FLAGS": "--trace",
+    "DREAM_WERROR": "OFF"
+  },
+  "dreamcomp_commit": "2f7b7c333e1600ba70c506b86ae1789edf8d5447",
+  "engine_changes": [
+    " M engine/runtime/boot/boot_main.cpp",
+    " M engine/translator/src/emit/emit.cpp"
+  ],
+  "dreamcomp_origin": "https://github.com/danielgomesvieira2000/dreamcomp.git"
+}
